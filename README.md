@@ -19,7 +19,8 @@ Tests - JUnit 4 + Mockito-Kotlin + Robolectric
 app/src/main/java/com/chatdemo/chat/
 ----------------------------------------------------------------------------------------------------
 
-````````* ChatApplication.kt              @HiltAndroidApp entry point
+````````
+* ChatApplication.kt              @HiltAndroidApp entry point
 * MainActivity.kt                 @AndroidEntryPoint, hosts ChatScreen
 * di/
 *      AppModule.kt               Hilt bindings for repository + reply generator
